@@ -52,6 +52,7 @@ When the HUD is hidden using F1, the coordinates will also be hidden. This follo
 
 | Minecraft | Fabric | Quilt | NeoForge | Forge |
 |-----------|--------|-------|----------|-------|
+| 26.4      | -      | -     | Yes      | -     |
 | 26.3      | Yes    | Yes   | Yes      | Yes   |
 | 26.2      | Yes    | Yes   | Yes      | Yes   |
 | 26.1.2    | Yes    | Yes   | Yes      | Yes   |
