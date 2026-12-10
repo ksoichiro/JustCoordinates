@@ -22,6 +22,8 @@ ForgeGradle 7.0.17 has a bug (IBM_SEMERU) on Gradle 9. Run this once after cloni
 
 This publishes a patched ForgeGradle to mavenLocal. When FG 7.0.18+ is released, follow the removal instructions in the script.
 
+Gradle 9.9+ and Fabric Loom 1.20+ (used for 26.x Fabric, see `fabric_loom_26_version`) require the JVM that runs Gradle to be Java 25 or newer. Older Loom cannot parse the `-mojang` LWJGL version names used since MC 26.4. Run `./gradlew` with `JAVA_HOME` pointing at a Java 25 JDK, even when building older MC versions.
+
 ### Commands
 
 Build a specific platform for a target Minecraft version:
