@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Minecraft 26.4 support for NeoForge
 
+### Changed
+
+- Updated Fabric Loom for Minecraft 26.x to 1.16.3 (fixes the Minecraft 26.2 Fabric build)
+
 ## [0.10.0] - 2026-09-20
 
 ### Added
