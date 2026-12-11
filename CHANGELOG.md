@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Minecraft 26.4 support for Fabric (not loadable on Quilt yet: Quilt Loader 0.30.2 reports a Fabric Loader version below the 0.20.0 that Fabric API requires)
+
+### Changed
+
+- Updated Gradle to 9.9.4 and Fabric Loom for 26.x to 1.20.1 (required to read Minecraft 26.4's LWJGL versions, and Gradle now needs to run on Java 25)
+
 ## [0.11.0] - 2026-12-10
 
 ### Added
