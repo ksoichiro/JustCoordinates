@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Minecraft 26.4 support for Fabric
+- Minecraft 26.4 support for Fabric (not loadable on Quilt yet: Quilt Loader 0.30.2 reports a Fabric Loader version below the 0.20.0 that Fabric API requires)
 
 ### Changed
 
