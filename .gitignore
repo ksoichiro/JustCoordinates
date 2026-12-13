@@ -25,6 +25,7 @@ run/
 runs/
 run-prod/
 logs/
+forge-*-installer.jar.log
 
 # Java
 *.class
