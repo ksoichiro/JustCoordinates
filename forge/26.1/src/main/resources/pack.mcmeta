@@ -1,6 +1,8 @@
 {
   "pack": {
     "description": "Just Coordinates",
-    "pack_format": 76
+    "pack_format": 76,
+    "min_format": 76,
+    "max_format": 76
   }
 }
