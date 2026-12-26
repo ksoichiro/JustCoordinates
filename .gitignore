@@ -26,6 +26,7 @@ runs/
 run-prod/
 logs/
 forge-*-installer.jar.log
+neoforge-*-installer.jar.log
 
 # Java
 *.class
