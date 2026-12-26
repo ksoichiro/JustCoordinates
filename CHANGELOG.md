@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Minecraft 26.4 support for Forge
 
+### Fixed
+
+- Crash on startup with NeoForge 26.4.0.6-beta or later on Minecraft 26.4. The mod now requires NeoForge 26.4.0.6-beta or later on this version
+
 ## [0.12.0] - 2026-12-11
 
 ### Added
