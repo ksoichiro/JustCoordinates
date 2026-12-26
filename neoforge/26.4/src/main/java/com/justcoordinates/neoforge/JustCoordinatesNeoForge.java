@@ -16,7 +16,7 @@ import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.fml.loading.FMLPaths;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
-import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
+import net.neoforged.neoforge.client.event.RegisterHudLayersEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 
 @Mod(JustCoordinates.MOD_ID)
@@ -35,7 +35,7 @@ public class JustCoordinatesNeoForge {
     @EventBusSubscriber(modid = JustCoordinates.MOD_ID, value = Dist.CLIENT)
     public static class ClientEvents {
         @SubscribeEvent
-        public static void registerGuiLayers(RegisterGuiLayersEvent event) {
+        public static void registerHudLayers(RegisterHudLayersEvent event) {
             event.registerAboveAll(
                     Identifier.fromNamespaceAndPath(JustCoordinates.MOD_ID, "coordinates_hud"),
                     CoordinatesHudRenderer::render);
