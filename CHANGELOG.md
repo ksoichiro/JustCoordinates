@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-26
+
 ### Added
 
 - Minecraft 26.4 support for Forge
@@ -14,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Crash on startup with NeoForge 26.4.0.6-beta or later on Minecraft 26.4. The mod now requires NeoForge 26.4.0.6-beta or later on this version
+- `JsonParseException` logged at startup with Forge on Minecraft 1.21.9 and later
 
 ## [0.12.0] - 2026-12-11
 
@@ -141,7 +144,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Multi-loader support: Fabric, NeoForge, Forge
 - Minecraft version support: 1.19.2, 1.20.1, 1.21.1, 1.21.3-1.21.11
 
-[Unreleased]: https://github.com/ksoichiro/JustCoordinates/compare/v0.12.0...HEAD
+[Unreleased]: https://github.com/ksoichiro/JustCoordinates/compare/v0.13.0...HEAD
+[0.13.0]: https://github.com/ksoichiro/JustCoordinates/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/ksoichiro/JustCoordinates/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/ksoichiro/JustCoordinates/compare/v0.10.0...v0.11.0
 [0.10.0]: https://github.com/ksoichiro/JustCoordinates/compare/v0.9.0...v0.10.0
