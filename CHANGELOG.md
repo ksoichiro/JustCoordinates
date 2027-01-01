@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Crash on startup with Forge 67.0.6 or later on Minecraft 26.4
+
 ## [0.13.0] - 2026-12-26
 
 ### Added
