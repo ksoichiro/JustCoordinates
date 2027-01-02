@@ -45,6 +45,7 @@ This mod supports **multiple mod loaders** across many Minecraft versions!
 
 | Minecraft | Fabric | Quilt | NeoForge | Forge |
 |-----------|--------|-------|----------|-------|
+| 26.4.1    | Yes    | -     | Yes      | Yes   |
 | 26.4      | Yes    | -     | Yes      | Yes   |
 | 26.3      | Yes    | Yes   | Yes      | Yes   |
 | 26.2      | Yes    | Yes   | Yes      | Yes   |
