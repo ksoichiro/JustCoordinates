@@ -48,7 +48,8 @@ collect JARs, then upload (tokens via `MODRINTH_TOKEN` / `CURSEFORGE_TOKEN`):
 ```
 ./gradlew release          # cleanAll + buildAll + collectJars -> build/release/
 ./gradlew releaseModrinth  # upload build/release/*.jar to Modrinth
-./gradlew releaseCurseForge
+./gradlew releaseCurseForge  # upload build/release/*.jar to CurseForge
+./gradlew releaseAll       # releaseModrinth + releaseCurseForge (add --dry-run to check without uploading)
 ```
 
 Per-version platforms (incl. Forge) come from `enabled_platforms` in
