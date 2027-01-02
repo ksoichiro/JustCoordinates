@@ -12,8 +12,8 @@ final class JustCoordinatesForgeClient {
     private JustCoordinatesForgeClient() {
     }
 
-    static void registerConfigScreen() {
-        ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+    static void registerConfigScreen(ModLoadingContext context) {
+        context.registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
                 () -> new ConfigScreenHandler.ConfigScreenFactory((minecraft, parent) -> new ConfigScreen(parent)));
     }
 }

@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Minecraft 26.4.1 support for Fabric, NeoForge, and Forge (the Fabric build is not loadable on Quilt yet, for the same reason as on 26.4)
 
+### Fixed
+
+- Crash on startup with Forge 67.0.6 or later on Minecraft 26.4
+
 ## [0.13.0] - 2026-12-26
 
 ### Added
